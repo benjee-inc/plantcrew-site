@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://plantcrewrobotics.com
+Sitemap: https://plantcrewrobotics.com/sitemap.xml
