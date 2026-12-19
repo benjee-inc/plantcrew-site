@@ -3,6 +3,8 @@ server {
   root /usr/share/nginx/html;
   index index.html;
   error_page 404 /404.html;
+  absolute_redirect off;
+  port_in_redirect off;
 
   location = /audit { return 301 /quote/; }
   location = /audit/ { return 301 /quote/; }
