@@ -3,5 +3,10 @@ server {
   root /usr/share/nginx/html;
   index index.html;
   error_page 404 /404.html;
+
+  location = /audit { return 301 /quote/; }
+  location = /audit/ { return 301 /quote/; }
+  location = /audit/index.html { return 301 /quote/; }
+
   location / { try_files $uri $uri/ =404; }
 }
