@@ -40,13 +40,13 @@ export function Footer() {
               <a href={`tel:${BRAND.phone}`}>{BRAND.phone}</a>
             </p>
           ) : null}
-          <p style={{ marginTop: 8 }}>Greater Toronto Area, Ontario.</p>
+          <p style={{ marginTop: 8 }}>Greater Toronto Area, Ontario</p>
         </div>
       </div>
       <div className="wrap footer-bottom">
         <p>
           {BRAND.name} · Cut-to-size engineering plastics · Greater Toronto Area,
-          Ontario.
+          Ontario
         </p>
       </div>
     </footer>

@@ -76,7 +76,7 @@ export function HeroVisual() {
         </text>
       </svg>
       <figcaption className="visual-caption">
-        Cut blanks: sheet, rod, bar, and tube. Saw-cut to ±1/16&quot;.
+        Cut sheet, rod, bar, and tube blanks with a ±1/16 inch saw-cut tolerance
       </figcaption>
     </figure>
   );

@@ -19,7 +19,7 @@ const body = IBM_Plex_Sans({
 
 const title = `${BRAND.name} | Cut-to-size engineering plastics for GTA machine shops`;
 const description =
-  "Cut-to-size Delrin, Nylon, UHMW, PTFE, Polycarbonate, and PEEK for CNC shops in the GTA and Southern Ontario. No full-sheet minimums. Lot certs included. Same-day quotes. Delivery in 24 to 48 hours.";
+  "PlantCrew cuts Delrin, nylon, UHMW, PTFE, polycarbonate, and PEEK to size for CNC shops in the GTA and Southern Ontario. There are no full-sheet minimums, lot certs are included, quotes go out the same day, and delivery takes 24 to 48 hours.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(BRAND.liveUrl),

@@ -10,7 +10,7 @@ export const MATERIALS = [
     colour: "Natural",
     forms: ["Sheet", "Rod", "Bar", "Tube"] as ShapeOption[],
     blurb:
-      "Machines clean and holds size. Used for gears, bushings, wear pads, and fixtures.",
+      "It machines cleanly and holds size, and shops use it for gears, bushings, wear pads, and fixtures.",
     swatch: "#efe6c9",
     ink: "#3a3424",
   },
@@ -22,7 +22,7 @@ export const MATERIALS = [
     colour: "Black",
     forms: ["Sheet", "Rod", "Bar", "Tube"] as ShapeOption[],
     blurb:
-      "Same acetal as natural Delrin, in black. Common on visible machine parts and fixtures.",
+      "This is the same acetal as natural Delrin, supplied in black for visible machine parts and fixtures.",
     swatch: "#1c1d1f",
     ink: "#f4f1ea",
   },
@@ -34,7 +34,7 @@ export const MATERIALS = [
     colour: "Natural",
     forms: ["Sheet", "Rod", "Bar", "Tube"] as ShapeOption[],
     blurb:
-      "Tough and wear resistant. Used for rollers, wear strips, gears, and structural plastic parts.",
+      "It is tough and wear resistant, and shops use it for rollers, wear strips, gears, and structural plastic parts.",
     swatch: "#e8dcc4",
     ink: "#3a3424",
   },
@@ -46,7 +46,7 @@ export const MATERIALS = [
     colour: "Natural",
     forms: ["Sheet", "Rod", "Bar"] as ShapeOption[],
     blurb:
-      "Low friction and high abrasion resistance. Used for wear strips, guides, and liners.",
+      "It has low friction and high abrasion resistance, and shops use it for wear strips, guides, and liners.",
     swatch: "#f4f6f2",
     ink: "#2a2e28",
   },
@@ -58,7 +58,7 @@ export const MATERIALS = [
     colour: "White",
     forms: ["Sheet", "Rod", "Tube"] as ShapeOption[],
     blurb:
-      "Very low friction and strong chemical resistance. Used for seals, seats, and chemical-service parts.",
+      "It has very low friction and strong chemical resistance, and shops use it for seals, seats, and chemical-service parts.",
     swatch: "#f7f7f4",
     ink: "#2c2c2a",
   },
@@ -70,7 +70,7 @@ export const MATERIALS = [
     colour: "Clear",
     forms: ["Sheet", "Rod", "Tube"] as ShapeOption[],
     blurb:
-      "Clear and impact resistant. Used for machine guards, covers, and sight windows.",
+      "It is clear and impact resistant, and shops use it for machine guards, covers, and sight windows.",
     swatch: "#d7e6ee",
     ink: "#1d333d",
   },
@@ -82,7 +82,7 @@ export const MATERIALS = [
     colour: "Natural",
     forms: ["Sheet", "Rod", "Tube"] as ShapeOption[],
     blurb:
-      "High-temperature, high-strength plastic for demanding machined parts.",
+      "It is a high-temperature, high-strength plastic for demanding machined parts.",
     swatch: "#c4a574",
     ink: "#2c2416",
   },

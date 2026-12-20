@@ -45,11 +45,11 @@ export function Catalog() {
         <p className="eyebrow" style={{ color: "#8a6a12" }}>
           Materials and shapes
         </p>
-        <h2>Order the blank, not the full sheet.</h2>
+        <h2>Stock materials and shapes</h2>
         <p className="section-lead">
-          Delrin natural and black, Nylon 6/6, UHMW, PTFE, Polycarbonate, and
-          PEEK. Sheet, rod, bar, and tube, cut to your size. Click a material or
-          a shape to fill the quote form.
+          We stock Delrin in natural and black, plus Nylon 6/6, UHMW, PTFE,
+          polycarbonate, and PEEK. Sheet, rod, bar, and tube are cut to the size
+          you send. Click a material or a shape to fill in the quote form.
         </p>
 
         <div className="filter-row" role="group" aria-label="Filter by material">
@@ -121,9 +121,11 @@ export function Catalog() {
                 ))}
               </div>
               <div className="card-meta">
-                <span>Cut to your blank size. Saw-cut tolerance ±1/16&quot;.</span>
-                <span>Lot / mill cert included on request.</span>
-                <span>One blank or a production run. No full-sheet minimum.</span>
+                <span>
+                  We cut to your blank size with a ±1/16 inch saw-cut tolerance.
+                  Lot and mill certs are included when you ask for them, and you
+                  can order one blank or a production run.
+                </span>
               </div>
             </article>
           ))}
