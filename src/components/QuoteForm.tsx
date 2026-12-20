@@ -140,11 +140,11 @@ export function QuoteForm({ headingLevel = 2 }: { headingLevel?: 1 | 2 }) {
     return (
       <div className="form-panel" ref={doneRef} tabIndex={-1} role="status">
         <p className="form-done">
-          {status === "sent" ? "Quote request received." : "Your email app should open now."}
+          {status === "sent" ? "Quote request received" : "Your email app should open now"}
         </p>
         <p style={{ marginTop: 10 }}>
           {status === "sent"
-            ? "We will send a firm delivered price the same day."
+            ? "We will send a delivered price the same day."
             : `Send the message to ${BRAND.email} and we will quote it the same day.`}
         </p>
         <ul className="confirm-list">
@@ -166,11 +166,11 @@ export function QuoteForm({ headingLevel = 2 }: { headingLevel?: 1 | 2 }) {
   return (
     <form className="form-panel" onSubmit={onSubmit}>
       <Heading className={headingLevel === 1 ? "page-title" : undefined} style={headingLevel === 2 ? { fontSize: 32, marginBottom: 8 } : undefined}>
-        {headingLevel === 1 ? "Get a same-day quote" : "Send your cut list"}
+        Your cut list
       </Heading>
       <p className="section-lead" style={{ marginBottom: 18 }}>
-        Material, shape, size, and quantity. We send a firm delivered price the
-        same day.
+        Fill in the material, shape, size, and quantity. We send a delivered
+        price the same day.
       </p>
       <div className="form-grid">
         <div className="field">
@@ -262,13 +262,13 @@ export function QuoteForm({ headingLevel = 2 }: { headingLevel?: 1 | 2 }) {
           <input id="phone" name="phone" type="tel" required autoComplete="tel" />
         </div>
         <div className="field full">
-          <label htmlFor="notes">Notes (optional)</label>
+          <label htmlFor="notes">Optional notes</label>
           <textarea id="notes" name="notes" />
         </div>
       </div>
       {status === "error" ? (
         <p className="form-error" ref={doneRef} tabIndex={-1} role="alert">
-          Something went wrong. Email the cut list to{" "}
+          The quote did not send. Email the cut list to{" "}
           <a href={`mailto:${BRAND.email}`}>{BRAND.email}</a>.
         </p>
       ) : null}

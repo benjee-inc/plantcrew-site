@@ -7,7 +7,7 @@ export default function NotFound() {
         <p className="eyebrow" style={{ color: "#8a6a12" }}>
           404
         </p>
-        <h1 className="page-title">That page is not here.</h1>
+        <h1 className="page-title">That page is not here</h1>
         <p className="section-lead">
           Materials, ordering, and the quote form are on the home page.
         </p>

@@ -3,9 +3,9 @@ import { QuoteForm } from "@/components/QuoteForm";
 import { BRAND } from "@/config/brand";
 
 export const metadata: Metadata = {
-  title: `Get a same-day quote | ${BRAND.name}`,
+  title: `Request a quote | ${BRAND.name}`,
   description:
-    "Send a cut list for Delrin, Nylon, UHMW, PTFE, Polycarbonate, or PEEK. Same-day quote. 24 to 48 hour delivery across the GTA.",
+    "Send a cut list for Delrin, nylon, UHMW, PTFE, polycarbonate, or PEEK. We quote the same day and deliver across the GTA in 24 to 48 hours.",
 };
 
 export default function QuotePage() {
@@ -14,11 +14,11 @@ export default function QuotePage() {
       <div className="wrap quote-layout">
         <div>
           <p className="eyebrow">Quote</p>
-          <h1 className="page-title">Get a same-day quote</h1>
+          <h1 className="page-title">Request a quote</h1>
           <p className="section-lead">
             Send the material, shape, thickness or diameter, cut size, and
-            quantity. We send a firm delivered price the same day. Delivery
-            across the GTA in 24 to 48 hours.
+            quantity. We send a delivered price the same day, and delivery
+            across the GTA takes 24 to 48 hours.
           </p>
         </div>
         <QuoteForm headingLevel={2} />
