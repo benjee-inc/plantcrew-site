@@ -30,8 +30,8 @@ export function Header() {
             ))}
           </ul>
         </nav>
-        <Link className="btn btn-white header-cta" href="/#quote">
-          Get a Quote
+        <Link className="btn btn-green header-cta" href="/#quote">
+          Get a quote
         </Link>
         <button
           type="button"
@@ -62,11 +62,11 @@ export function Header() {
             ))}
           </ul>
           <Link
-            className="btn btn-white w-full"
+            className="btn btn-green w-full"
             href="/#quote"
             onClick={() => setOpen(false)}
           >
-            Get a Quote
+            Get a quote
           </Link>
         </div>
       </div>

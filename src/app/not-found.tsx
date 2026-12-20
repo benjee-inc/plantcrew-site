@@ -9,10 +9,10 @@ export default function NotFound() {
           Materials, cutting details and the quote form are on the home page.
         </p>
         <div className="final-actions">
-          <Link className="btn btn-ghost btn-lg" href="/">
+          <Link className="btn btn-outline btn-lg" href="/">
             Back to the home page
           </Link>
-          <Link className="btn btn-blue btn-lg" href="/quote/">
+          <Link className="btn btn-green btn-lg" href="/quote/">
             Get a quote
           </Link>
         </div>

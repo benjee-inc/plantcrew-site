@@ -1,9 +1,21 @@
 import Link from "next/link";
 import { Catalog } from "@/components/Catalog";
-import { HeroQuoteCard } from "@/components/HeroQuoteCard";
 import { QuoteForm } from "@/components/QuoteForm";
 import { ShapeCards } from "@/components/ShapeCards";
 import { BRAND } from "@/config/brand";
+
+const CITIES = [
+  "Mississauga",
+  "Brampton",
+  "Toronto",
+  "Etobicoke",
+  "Vaughan",
+  "Markham",
+  "Oakville",
+  "Hamilton",
+  "Waterloo",
+  "Cambridge",
+];
 
 const FAQS = [
   {
@@ -44,14 +56,9 @@ export default function HomePage() {
   return (
     <main id="content">
       <section className="hero">
-        <img
-          className="hero-photo"
-          src="/images/hero-shop.jpg"
-          alt="Workshop cutting a plastic blank on a panel saw"
-        />
-        <div className="hero-scrim" />
         <div className="wrap hero-grid">
           <div>
+            <p className="eyebrow">GTA AND SOUTHERN ONTARIO</p>
             <h1>Engineering plastics cut to size</h1>
             <p className="hero-lead">
               Delrin, Nylon, UHMW, PTFE, polycarbonate and PEEK. Cut from sheet,
@@ -61,24 +68,34 @@ export default function HomePage() {
               For machine shops, OEMs and manufacturers in the GTA.
             </p>
             <div className="hero-actions">
-              <Link className="btn btn-blue btn-lg" href="/#quote">
+              <Link className="btn btn-green btn-lg" href="/#quote">
                 Get a quote
               </Link>
-            </div>
-            <div className="trust-row">
-              <span>No full-sheet minimums</span>
-              <span>Same-day quotes</span>
-              <span>Delivery in 24–48 hours</span>
+              <Link className="btn btn-outline btn-lg" href="/#materials">
+                Browse materials
+              </Link>
             </div>
           </div>
-          <HeroQuoteCard />
+          <img
+            className="hero-photo"
+            src="/images/hero-shop.jpg"
+            alt="Workshop cutting a plastic blank on a panel saw"
+          />
+        </div>
+        <div className="spec-bar">
+          <div className="wrap spec-bar-grid">
+            <div>No full-sheet minimums</div>
+            <div>Standard saw-cut ±1/16&quot;</div>
+            <div>Same-day quotes</div>
+            <div>24–48 hr GTA delivery</div>
+          </div>
         </div>
       </section>
 
       <Catalog />
       <ShapeCards />
 
-      <section className="section" id="industries">
+      <section className="section band-stone" id="industries">
         <div className="wrap">
           <h2>Machine shops and manufacturers</h2>
           <div className="industry-grid">
@@ -106,7 +123,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section section-alt" id="cutting">
+      <section className="section band-white" id="cutting">
         <div className="wrap cutting-grid">
           <img
             className="cutting-photo"
@@ -140,7 +157,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section" id="quote">
+      <section className="section band-stone" id="quote">
         <div className="wrap quote-layout">
           <div>
             <h2>Send us your cut list</h2>
@@ -172,7 +189,7 @@ Polycarbonate Clear | Sheet | 0.250" x 24" x 30" | Qty 2`}</pre>
         </div>
       </section>
 
-      <section className="section section-alt" id="delivery">
+      <section className="section band-white" id="delivery">
         <div className="wrap">
           <h2>GTA and Southern Ontario delivery</h2>
           <p className="section-lead">
@@ -180,6 +197,11 @@ Polycarbonate Clear | Sheet | 0.250" x 24" x 30" | Qty 2`}</pre>
             Mississauga, Brampton, Toronto, Etobicoke, Vaughan, Markham,
             Oakville, Hamilton, Waterloo and Cambridge.
           </p>
+          <div className="city-list">
+            {CITIES.map((city) => (
+              <span key={city}>{city}</span>
+            ))}
+          </div>
           <p className="section-note">
             GTA delivery typically takes 24–48 hours on stocked material.
           </p>
@@ -190,7 +212,7 @@ Polycarbonate Clear | Sheet | 0.250" x 24" x 30" | Qty 2`}</pre>
         </div>
       </section>
 
-      <section className="section" id="faq">
+      <section className="section band-stone" id="faq">
         <div className="wrap">
           <h2>Questions before ordering?</h2>
           <div className="faq-grid">
@@ -213,7 +235,7 @@ Polycarbonate Clear | Sheet | 0.250" x 24" x 30" | Qty 2`}</pre>
             spreadsheet if that&apos;s easier.
           </p>
           <div className="final-actions">
-            <Link className="btn btn-blue btn-lg" href="/#quote">
+            <Link className="btn btn-green btn-lg" href="/#quote">
               Get a quote
             </Link>
             <a className="email-link" href={`mailto:${BRAND.email}`}>

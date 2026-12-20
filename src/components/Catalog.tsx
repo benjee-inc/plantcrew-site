@@ -5,7 +5,7 @@ import { sendQuotePrefill } from "@/lib/quote-bus";
 
 export function Catalog() {
   return (
-    <section className="section" id="materials">
+    <section className="section band-stone" id="materials">
       <div className="wrap">
         <h2>Plastics we supply</h2>
         <p className="section-lead">
@@ -18,7 +18,7 @@ export function Catalog() {
               <img src={item.image} alt={`${item.name} stock`} />
               <div className="material-body">
                 <h3>{item.name}</h3>
-                <p className="colour">{item.colour}</p>
+                <p className="colour-badge">{item.colour}</p>
                 <p>{item.blurb}</p>
                 <div className="pill-row">
                   {item.pills.map((pill) => (
@@ -41,7 +41,7 @@ export function Catalog() {
           ))}
         </div>
         <div className="section-actions">
-          <a className="btn btn-blue" href="#quote">
+          <a className="btn btn-green" href="#quote">
             Ask about a material
           </a>
         </div>

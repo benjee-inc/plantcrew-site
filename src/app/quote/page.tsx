@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function QuotePage() {
   return (
-    <main id="content" className="section quote-page">
+    <main id="content" className="section quote-page band-stone">
       <div className="wrap quote-layout">
         <div>
           <h1 className="page-title">Send us your cut list</h1>

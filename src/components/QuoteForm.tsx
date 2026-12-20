@@ -293,7 +293,7 @@ export function QuoteForm() {
         </p>
       ) : null}
       <div className="form-foot">
-        <button className="btn btn-blue btn-lg" type="submit" disabled={status === "sending"}>
+        <button className="btn btn-green btn-lg" type="submit" disabled={status === "sending"}>
           {status === "sending" ? "Sending" : "Request a quote"}
         </button>
       </div>
