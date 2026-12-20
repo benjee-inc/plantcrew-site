@@ -28,7 +28,7 @@ const SHAPES: { shape: ShapeOption; title: string; body: string }[] = [
 
 export function ShapeCards() {
   return (
-    <section className="section section-alt" id="shapes">
+    <section className="section band-white" id="shapes">
       <div className="wrap">
         <h2>What shape do you need?</h2>
         <div className="shape-grid">

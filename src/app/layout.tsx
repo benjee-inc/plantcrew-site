@@ -1,14 +1,26 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { IBM_Plex_Mono, IBM_Plex_Sans, Space_Grotesk } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { BRAND } from "@/config/brand";
 import "./globals.css";
 
-const sans = Inter({
+const sans = IBM_Plex_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   variable: "--font-sans-loaded",
+});
+
+const display = Space_Grotesk({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-display-loaded",
+});
+
+const mono = IBM_Plex_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-mono-loaded",
 });
 
 const title = `${BRAND.name} | Engineering plastics cut to size`;
@@ -58,7 +70,7 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en-CA" className={sans.variable}>
+    <html lang="en-CA" className={`${sans.variable} ${display.variable} ${mono.variable}`}>
       <body>
         <script
           type="application/ld+json"
