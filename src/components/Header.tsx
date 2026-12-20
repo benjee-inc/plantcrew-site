@@ -6,8 +6,9 @@ import { Logo } from "@/components/Logo";
 
 const LINKS = [
   { href: "/#materials", label: "Materials" },
-  { href: "/#ordering", label: "How ordering works" },
-  { href: "/#quote", label: "Quote" },
+  { href: "/#shapes", label: "Shapes" },
+  { href: "/#cutting", label: "Cutting" },
+  { href: "/#delivery", label: "Delivery" },
   { href: "/#faq", label: "FAQ" },
 ];
 
@@ -29,8 +30,8 @@ export function Header() {
             ))}
           </ul>
         </nav>
-        <Link className="btn btn-accent header-cta" href="/#quote">
-          Get a same-day quote
+        <Link className="btn btn-white header-cta" href="/#quote">
+          Get a Quote
         </Link>
         <button
           type="button"
@@ -40,11 +41,11 @@ export function Header() {
           onClick={() => setOpen((value) => !value)}
         >
           <span className="sr-only">{open ? "Close menu" : "Open menu"}</span>
-          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
             <path
-              d="M 3 7 H 21 M 3 12 H 21 M 3 17 H 21"
+              d="M 4 7 H 20 M 4 12 H 20 M 4 17 H 20"
               stroke="currentColor"
-              strokeWidth="2.2"
+              strokeWidth="1.8"
             />
           </svg>
         </button>
@@ -60,8 +61,12 @@ export function Header() {
               </li>
             ))}
           </ul>
-          <Link className="btn btn-accent w-full" href="/#quote" onClick={() => setOpen(false)}>
-            Get a same-day quote
+          <Link
+            className="btn btn-white w-full"
+            href="/#quote"
+            onClick={() => setOpen(false)}
+          >
+            Get a Quote
           </Link>
         </div>
       </div>

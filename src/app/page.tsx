@@ -1,207 +1,224 @@
 import Link from "next/link";
 import { Catalog } from "@/components/Catalog";
-import { HeroVisual } from "@/components/HeroVisual";
+import { HeroQuoteCard } from "@/components/HeroQuoteCard";
 import { QuoteForm } from "@/components/QuoteForm";
+import { ShapeCards } from "@/components/ShapeCards";
+import { BRAND } from "@/config/brand";
 
-const CITIES = [
-  "Mississauga",
-  "Brampton",
-  "Toronto",
-  "Etobicoke",
-  "Vaughan",
-  "Markham",
-  "Oakville",
-  "Hamilton",
-  "Waterloo",
-  "Cambridge",
+const FAQS = [
+  {
+    q: "Can I order less than a full sheet?",
+    a: "Yes. There's no full-sheet minimum. You can order a single blank or a larger batch.",
+  },
+  {
+    q: "Can you cut material to my dimensions?",
+    a: 'Yes. Send us the dimensions and quantities. Our standard saw-cut tolerance is ±1/16".',
+  },
+  {
+    q: "Do you machine finished parts?",
+    a: "Our current service is supplying plastic stock cut to size. We supply blanks for your shop to machine.",
+  },
+  {
+    q: "Can I send you a drawing?",
+    a: "Yes. Send a PDF, spreadsheet or cut list with your quote request.",
+  },
+  {
+    q: "How quickly will I get a quote?",
+    a: "We aim to send quotes the same day.",
+  },
+  {
+    q: "How long does delivery take?",
+    a: "GTA deliveries typically take 24–48 hours on stocked material.",
+  },
+  {
+    q: "Do you supply material certificates?",
+    a: "Lot documentation is supplied with orders. Let us know if you need additional mill certification.",
+  },
+  {
+    q: "What payment methods do you accept?",
+    a: "Card, Interac e-Transfer and purchase orders for approved accounts.",
+  },
 ];
 
 export default function HomePage() {
   return (
     <main id="content">
       <section className="hero">
+        <img
+          className="hero-photo"
+          src="/images/hero-shop.jpg"
+          alt="Workshop cutting a plastic blank on a panel saw"
+        />
+        <div className="hero-scrim" />
         <div className="wrap hero-grid">
           <div>
-            <p className="eyebrow">GTA and Southern Ontario</p>
-            <h1>Cut-to-size engineering plastics</h1>
+            <h1>Engineering plastics cut to size</h1>
             <p className="hero-lead">
-              We cut Delrin, nylon, UHMW, PTFE, polycarbonate, and PEEK to your
-              blank size for CNC machine shops and hardware teams. Sheet, rod,
-              bar, and tube are available with no full-sheet minimum, lot certs
-              are included, and quotes go out the same day. Delivery across
-              Mississauga, Brampton, Toronto, Vaughan, Oakville, Hamilton, and
-              nearby areas takes 24 to 48 hours.
+              Delrin, Nylon, UHMW, PTFE, polycarbonate and PEEK. Cut from sheet,
+              rod, bar and tube to the dimensions you specify.
+            </p>
+            <p className="hero-audience">
+              For machine shops, OEMs and manufacturers in the GTA.
             </p>
             <div className="hero-actions">
-              <Link className="btn btn-accent btn-lg" href="/#quote">
-                Get a same-day quote
-              </Link>
-              <Link className="btn btn-outline btn-lg" href="/#materials">
-                See materials
+              <Link className="btn btn-blue btn-lg" href="/#quote">
+                Get a quote
               </Link>
             </div>
-          </div>
-          <HeroVisual />
-        </div>
-        <div className="wrap">
-          <div className="spec-strip">
-            <div>
-              <strong>No minimums</strong>
-              <span>One blank or a full run</span>
-            </div>
-            <div>
-              <strong>±1/16&quot;</strong>
-              <span>Saw-cut blanks for CNC</span>
-            </div>
-            <div>
-              <strong>Lot certs</strong>
-              <span>Included with the order</span>
-            </div>
-            <div>
-              <strong>24 to 48 hours</strong>
-              <span>Delivery across the GTA</span>
+            <div className="trust-row">
+              <span>No full-sheet minimums</span>
+              <span>Same-day quotes</span>
+              <span>Delivery in 24–48 hours</span>
             </div>
           </div>
+          <HeroQuoteCard />
         </div>
       </section>
 
       <Catalog />
+      <ShapeCards />
 
-      <section className="section section-dark" id="ordering">
+      <section className="section" id="industries">
         <div className="wrap">
-          <p className="eyebrow">Ordering</p>
-          <h2>How ordering works</h2>
-          <div className="steps">
-            <article className="step">
-              <div className="step-num">1</div>
-              <h3>Send your cut list</h3>
+          <h2>Machine shops and manufacturers</h2>
+          <div className="industry-grid">
+            <article className="industry-card">
+              <h3>CNC machine shops</h3>
               <p>
-                Tell us the material, shape, dimensions, and quantity for each
-                blank.
+                You have a job to run and need the right material in the right
+                size. Send us your cut list and we&apos;ll quote the material and
+                saw-cut blanks so you don&apos;t have to buy a full sheet or bar
+                for a handful of parts. Whether it&apos;s one job or a regular
+                order, send us what you need.
               </p>
             </article>
-            <article className="step">
-              <div className="step-num">2</div>
-              <h3>Get a quote the same day</h3>
+            <article className="industry-card">
+              <h3>OEMs and manufacturers</h3>
               <p>
-                We send one delivered price the same day, covering the cut stock
-                and delivery to your shop.
-              </p>
-            </article>
-            <article className="step">
-              <div className="step-num">3</div>
-              <h3>Delivered to your shop in 24 to 48 hours</h3>
-              <p>
-                We cut the blanks, check them with calipers, attach the lot
-                cert, and deliver to your receiving dock in 24 to 48 hours.
+                Buying plastic stock for machine components, production
+                equipment, fixtures or wear parts? We supply cut-to-size material
+                for new builds, maintenance work and repeat production. Send us
+                your dimensions, quantities and material requirements. We can
+                quote individual orders or recurring requirements.
               </p>
             </article>
           </div>
         </div>
       </section>
 
-      <section className="section section-alt" id="why">
-        <div className="wrap">
-          <p className="eyebrow" style={{ color: "#8a6a12" }}>
-            Every order
-          </p>
-          <h2>What comes with every order</h2>
-          <div className="why-grid">
-            <article className="why-card">
-              <h3>No full-sheet minimums</h3>
-              <p>
-                You can order one blank or a production run, so you only buy the
-                plastic you will machine.
-              </p>
-            </article>
-            <article className="why-card">
-              <h3>24 to 48 hour GTA delivery</h3>
-              <p>
-                We deliver across the GTA in 24 to 48 hours. That helps when a
-                distributor is quoting a 6 to 8 week backorder or the stock has
-                to come across the border.
-              </p>
-            </article>
-            <article className="why-card">
-              <h3>Lot and mill certs included</h3>
-              <p>
-                The lot cert comes with the order, so the material on the bench
-                matches the paperwork.
-              </p>
-            </article>
-            <article className="why-card">
-              <h3>Same-day quotes</h3>
-              <p>
-                Send the cut list and we will quote a delivered price the same
-                day.
-              </p>
-            </article>
+      <section className="section section-alt" id="cutting">
+        <div className="wrap cutting-grid">
+          <img
+            className="cutting-photo"
+            src="/images/cutting-saw.jpg"
+            alt="Panel saw cutting plastic blanks beside digital calipers"
+          />
+          <div>
+            <h2>Tell us the finished blank size</h2>
+            <p className="section-lead">
+              We cut stock to the dimensions on your order.
+            </p>
+            <p className="spec-callout">Standard saw-cut tolerance: ±1/16&quot;</p>
+            <h3 className="subhead">A few things to know</h3>
+            <ul className="know-list">
+              <li>These are saw-cut blanks, not finished CNC-machined parts.</li>
+              <li>
+                Include the material, thickness or diameter, length, width and
+                quantity in your request.
+              </li>
+              <li>If your part needs a tighter tolerance, tell us before ordering.</li>
+              <li>
+                Lot documentation is supplied with orders. Ask about any
+                additional mill certification requirements.
+              </li>
+            </ul>
+            <p className="section-note">
+              Have a drawing or spreadsheet? Send it along with your quote
+              request.
+            </p>
           </div>
         </div>
       </section>
 
-      <section className="section section-dark" id="quote">
+      <section className="section" id="quote">
         <div className="wrap quote-layout">
           <div>
-            <p className="eyebrow">Quote</p>
-            <h2>Request a quote</h2>
+            <h2>Send us your cut list</h2>
             <p className="section-lead">
-              Send the material, shape, thickness or diameter, cut size, and
-              quantity. We quote a delivered price the same day.
+              You don&apos;t need to put together a complicated RFQ. Email us a
+              list or fill out the quote form with:
             </p>
+            <ul className="quote-points">
+              <li>Material and colour</li>
+              <li>Sheet, rod, bar or tube</li>
+              <li>Thickness or diameter</li>
+              <li>Cut dimensions</li>
+              <li>Quantity</li>
+              <li>Delivery location</li>
+            </ul>
+            <p className="section-note">
+              We&apos;ll review it and send you a delivered price the same day.
+              Once you approve the quote, we&apos;ll prepare the order and
+              arrange delivery.
+            </p>
+            <div className="sample-card">
+              <p>Sample cut list</p>
+              <pre>{`Delrin Black | Sheet | 0.500" x 12" x 18" | Qty 4
+UHMW-PE Natural | Bar | 1.000" x 2" x 36" | Qty 10
+Polycarbonate Clear | Sheet | 0.250" x 24" x 30" | Qty 2`}</pre>
+            </div>
           </div>
           <QuoteForm />
         </div>
       </section>
 
-      <section className="section section-paper" id="faq">
-        <div className="wrap faq-grid">
-          <div>
-            <p className="eyebrow" style={{ color: "#8a6a12" }}>
-              Service area
-            </p>
-            <h2>Where we deliver</h2>
-            <p className="section-lead">
-              We deliver to Mississauga, Brampton, Toronto, Etobicoke, Vaughan,
-              Markham, Oakville, Hamilton, Waterloo, Cambridge, and across
-              Southern Ontario.
-            </p>
-            <div className="city-list">
-              {CITIES.map((city) => (
-                <span key={city}>{city}</span>
-              ))}
-            </div>
+      <section className="section section-alt" id="delivery">
+        <div className="wrap">
+          <h2>GTA and Southern Ontario delivery</h2>
+          <p className="section-lead">
+            We deliver engineering plastics to machine shops and manufacturers in
+            Mississauga, Brampton, Toronto, Etobicoke, Vaughan, Markham,
+            Oakville, Hamilton, Waterloo and Cambridge.
+          </p>
+          <p className="section-note">
+            GTA delivery typically takes 24–48 hours on stocked material.
+          </p>
+          <p className="section-note">
+            Need delivery somewhere else in Southern Ontario? Send us your postal
+            code.
+          </p>
+        </div>
+      </section>
+
+      <section className="section" id="faq">
+        <div className="wrap">
+          <h2>Questions before ordering?</h2>
+          <div className="faq-grid">
+            {FAQS.map((item) => (
+              <article className="faq-item" key={item.q}>
+                <h3>{item.q}</h3>
+                <p>{item.a}</p>
+              </article>
+            ))}
           </div>
-          <div>
-            <p className="eyebrow" style={{ color: "#8a6a12" }}>
-              FAQ
-            </p>
-            <h2>Common questions</h2>
-            <div className="faq-item">
-              <h3>What is your cut tolerance?</h3>
-              <p>
-                Saw-cut blanks are held to ±1/16 inch, which is ready for CNC.
-              </p>
-            </div>
-            <div className="faq-item">
-              <h3>Is there a minimum order?</h3>
-              <p>There is no minimum. You can order one blank or a full run.</p>
-            </div>
-            <div className="faq-item">
-              <h3>Do you include lot and mill certs?</h3>
-              <p>Yes. Lot and mill certs are included with the order.</p>
-            </div>
-            <div className="faq-item">
-              <h3>How fast is delivery?</h3>
-              <p>Delivery across the GTA takes 24 to 48 hours.</p>
-            </div>
-            <div className="faq-item">
-              <h3>How do I pay?</h3>
-              <p>
-                You can pay by card, Interac e-Transfer, or PO if your shop is
-                already set up with us.
-              </p>
-            </div>
+        </div>
+      </section>
+
+      <section className="final-cta">
+        <div className="wrap">
+          <h2>Have a cut list? Send it over</h2>
+          <p>
+            Tell us the material, dimensions and quantity. We&apos;ll check the
+            request and send you a price. You can attach a drawing or
+            spreadsheet if that&apos;s easier.
+          </p>
+          <div className="final-actions">
+            <Link className="btn btn-blue btn-lg" href="/#quote">
+              Get a quote
+            </Link>
+            <a className="email-link" href={`mailto:${BRAND.email}`}>
+              {BRAND.email}
+            </a>
           </div>
         </div>
       </section>

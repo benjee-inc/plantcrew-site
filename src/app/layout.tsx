@@ -1,25 +1,19 @@
 import type { Metadata } from "next";
-import { Barlow_Condensed, IBM_Plex_Sans } from "next/font/google";
+import { Inter } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { BRAND } from "@/config/brand";
 import "./globals.css";
 
-const display = Barlow_Condensed({
-  subsets: ["latin"],
-  weight: ["600", "700"],
-  variable: "--font-display-loaded",
-});
-
-const body = IBM_Plex_Sans({
+const sans = Inter({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
-  variable: "--font-body-loaded",
+  variable: "--font-sans-loaded",
 });
 
-const title = `${BRAND.name} | Cut-to-size engineering plastics for GTA machine shops`;
+const title = `${BRAND.name} | Engineering plastics cut to size`;
 const description =
-  "PlantCrew cuts Delrin, nylon, UHMW, PTFE, polycarbonate, and PEEK to size for CNC shops in the GTA and Southern Ontario. There are no full-sheet minimums, lot certs are included, quotes go out the same day, and delivery takes 24 to 48 hours.";
+  "PlantCrew cuts Delrin, Nylon, UHMW, PTFE, polycarbonate and PEEK to size for machine shops, OEMs and manufacturers in the GTA.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(BRAND.liveUrl),
@@ -64,7 +58,7 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en-CA" className={`${display.variable} ${body.variable}`}>
+    <html lang="en-CA" className={sans.variable}>
       <body>
         <script
           type="application/ld+json"
